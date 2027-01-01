@@ -7,7 +7,7 @@ app.listen(3000);
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'kysm.aternos.me,
+    host: 'kysm.aternos.me',
     port: 26895,
     username: 'AFK_Bot',
     version: false
